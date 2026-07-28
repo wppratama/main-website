@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[3528],{3168:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/main-website/blog","page":1,"postsPerPage":10,"totalPages":2,"totalCount":12,"nextPage":"/main-website/blog/page/2","blogDescription":"Berita dan pembaruan terkini dari Platform Piksel","blogTitle":"Berita"}}')}}]);

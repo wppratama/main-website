@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://staging.piksel.big.go.id/main-website/blog/</id>
+    <title>Piksel Blog</title>
+    <updated>2026-07-10T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://staging.piksel.big.go.id/main-website/blog/"/>
+    <subtitle>Piksel Blog</subtitle>
+    <icon>https://staging.piksel.big.go.id/main-website/img/favicons/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Bekerja dengan AI Agent dalam Pengembangan Piksel]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/ai-agent-pengembangan-piksel/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/ai-agent-pengembangan-piksel/"/>
+        <updated>2026-07-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Dalam beberapa bulan terakhir, tim Piksel mulai memanfaatkan AI Agent untuk mempercepat pengembangan platform, dari membangun aplikasi hingga mengolah data citra satelit. Meski begitu, arah dan mutu pengembangan tetap ditentukan oleh manusia di baliknya.]]></summary>
+        <content type="html"><![CDATA[<p>Pengembangan platform Piksel mencakup berbagai aspek, mulai dari pembangunan infrastruktur, aplikasi, hingga pengolahan data citra satelit. Di tengah keterbatasan jumlah dan kapasitas sumber daya manusia, dalam beberapa bulan terakhir tim Piksel mulai memanfaatkan AI Agent untuk mempercepat proses pengembangan yang sebelumnya dikerjakan secara manual. Berbeda dengan chatbot biasa, AI Agent dapat menjalankan serangkaian tugas dengan memanfaatkan berbagai tools, sehingga mampu menyelesaikan pekerjaan yang melibatkan banyak tahapan secara lebih efektif.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260710-pengolahan-ai.webp" alt="Tim Piksel memanfaatkan AI Agent dalam pengembangan platform" style="width:100%;height:auto"><figcaption>Tim Piksel memanfaatkan AI Agent dalam pengembangan platform</figcaption></figure>
+<p>Menurut Muhammad Taufik, AI Agent memberikan nilai tambah karena mampu memahami konteks yang kompleks, menggunakan tools yang tersedia, serta mengelola beberapa proses secara bersamaan. Dalam pengembangan aplikasi, misalnya, AI dapat menghasilkan beberapa alternatif prototipe website untuk dibandingkan dan dipilih sesuai kebutuhan. Kemampuan ini membantu tim mempercepat eksplorasi ide sejak tahap awal pengembangan.</p>
+<p>Namun, Taufik menggarisbawahi bahwa AI Agent tidak menggantikan peran manusia karena kualitas keluaran AI bergantung pada kejelasan konteks dan arah yang diberikan penggunanya. Selain itu, AI mampu menghasilkan banyak keluaran dengan cepat dan tampak meyakinkan, tetapi tidak semuanya relevan atau tepat sasaran, sebuah kecenderungan yang belakangan dikenal dengan istilah "AI slop". Karena itu, pengguna dituntut tidak hanya memberi arahan yang jelas, tetapi juga memiliki kepekaan untuk mengenali ketika AI mulai berlebihan atau menyimpang dari tujuan. Di sinilah manusia berperan sebagai lapisan kendali mutu untuk memastikan keluaran AI sesuai dengan kebutuhan pengembangan.</p>
+<p>Salah satu cara tim Piksel menjaga hal tersebut adalah dengan menerapkan guardrail pada AI Agent. Sebelum digunakan, AI Agent dikonfigurasi untuk mengikuti konvensi pengembangan yang telah ditetapkan, mulai dari standar penulisan kode hingga langkah-langkah yang harus dilakukan sebelum melakukan commit. Dengan batasan ini, kode yang dihasilkan tetap rapi dan bebas bug. Terlebih, kode yang menumpuk justru menjadi beban untuk dipelihara, sehingga tim harus tetap memahami kode yang dibuat AI.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260710-agent-context.webp" alt="AI Agent menjelaskan langkah sebelum commit sesuai konvensi Piksel" style="width:100%;height:auto"><figcaption>AI Agent yang dikonfigurasi untuk memahami konteks dan konvensi pengembangan Piksel</figcaption></figure>
+<p>Manfaat AI Agent juga dirasakan oleh Elgodwistra Kartikoputro. Menurutnya, AI Agent membantu pengguna mengeksplorasi berbagai kemungkinan solusi, terutama bagi mereka yang baru memasuki dunia pengembangan. Selain itu, AI dapat membantu mengidentifikasi bug atau error pada kode program, menjelaskan penyebabnya, serta memberikan rekomendasi perbaikan yang dapat segera diuji oleh pengembang.</p>
+<p>Kehadiran AI Agent sangat membantu mempercepat pengembangan Piksel yang cukup kompleks, sekaligus memudahkan proses onboarding anggota tim meski dengan pengalaman yang terbatas, selama AI Agent telah diberi guardrail dan mengikuti konvensi pengembangan. Karena itu, tim Piksel terus mengeksplorasi sejauh mana AI Agent dapat dimanfaatkan.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="AI" term="AI"/>
+        <category label="code" term="code"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mengubah Ribuan Citra Satelit Menjadi Peta Bebas Awan Indonesia]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/geomad-peta-bebas-awan/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/geomad-peta-bebas-awan/"/>
+        <updated>2026-07-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ribuan citra satelit diolah menjadi peta bebas awan yang menyajikan gambaran permukaan Indonesia secara lebih jelas dan konsisten. Produk geospasial ini mendukung berbagai kebutuhan analisis, pemantauan wilayah, serta pengambilan keputusan berbasis data yang akurat.]]></summary>
+        <content type="html"><![CDATA[<p>Sebagian wilayah Indonesia memiliki tingkat tutupan awan yang tinggi sehingga menyulitkan analisis berbasis citra satelit. Untuk mengatasi kendala tersebut, dikembangkan GeoMAD, yaitu produk citra komposit yang dihasilkan dari nilai median piksel citra satelit dalam periode tertentu. Metode ini mampu mengurangi pengaruh awan dan menghasilkan citra permukaan bumi yang lebih konsisten. GeoMAD menjadi sumber data yang penting untuk analisis multitemporal, seperti pemantauan perubahan tutupan lahan, perkembangan wilayah, serta berbagai kajian lingkungan.</p>
+<p>Hingga saat ini, Piksel telah menghasilkan GeoMAD untuk seluruh wilayah Indonesia menggunakan data Sentinel-2 pada periode 2021 hingga 2025. Menurut Wahyu Lazuardi, proses pengolahan dilakukan dengan membagi wilayah Indonesia menjadi 1.631 tile berukuran 6 km × 6 km. Pendekatan ini memungkinkan pemrosesan data dilakukan secara paralel sehingga mampu menangani volume data yang sangat besar dalam waktu yang relatif singkat.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260709-proses-geomad.webp" alt="Proses GeoMAD" style="width:100%;height:auto"><figcaption>Pengolahan GeoMAD</figcaption></figure>
+<p>Seluruh proses produksi GeoMAD dijalankan menggunakan Argo Workflows pada infrastruktur komputasi awan yang memanfaatkan lebih dari 250 CPU dan memori 2,5 TB. Dengan dukungan komputasi tersebut, pembuatan GeoMAD untuk cakupan satu tahun data Indonesia dapat diselesaikan dalam waktu sekitar tiga hari. Efisiensi ini memungkinkan pembaruan produk dilakukan secara rutin untuk mendukung berbagai kebutuhan analisis geospasial.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260709-argo.webp" alt="Argo" style="width:100%;height:auto"><figcaption>Proses menjalankan Argo Workflows</figcaption></figure>
+<p>Meski demikian, pengembangan GeoMAD masih menghadapi sejumlah tantangan. Ketersediaan data berkualitas pada wilayah yang sering tertutup awan, terutama di daerah pegunungan, menjadi salah satu kendala utama. Selain itu, diperlukan konfigurasi masking awan yang optimal untuk menghasilkan citra berkualitas tinggi, serta pengaturan sumber daya komputasi yang efisien agar pemrosesan data skala nasional dapat berjalan dengan cepat dan andal. Berbagai tantangan tersebut terus menjadi fokus pengembangan untuk meningkatkan kualitas dan manfaat GeoMAD bagi pengguna data geospasial di Indonesia.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="geomad" term="geomad"/>
+        <category label="citra" term="citra"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ketika Satelit Menceritakan Perubahan Pesisir Indonesia]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/perubahan-garis-pantai/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/perubahan-garis-pantai/"/>
+        <updated>2026-07-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Citra satelit menyimpan kisah tentang dinamika wilayah pesisir Indonesia. Melalui analisis geospasial, perubahan garis pantai dapat dipantau secara akurat untuk mendukung pengelolaan pesisir, mitigasi bencana, dan perencanaan pembangunan yang berkelanjutan.]]></summary>
+        <content type="html"><![CDATA[<p>Garis pantai merupakan salah satu wilayah yang paling dinamis di Indonesia. Perubahan akibat abrasi, sedimentasi, pembangunan pesisir, maupun aktivitas tektonik dapat memengaruhi kehidupan masyarakat yang tinggal di kawasan pantai. Untuk mendukung pemantauan perubahan tersebut, Piksel menyediakan kemampuan analisis perubahan garis pantai yang memungkinkan pengguna melihat dinamika pesisir Indonesia secara historis dan terukur menggunakan data satelit.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260708-proses-pengerjaan.webp" alt="Proses Pengerjaan" style="width:100%;height:auto"><figcaption>Pengolahan garis pantai menggunakan platform Piksel</figcaption></figure>
+<p>Analisis ini memanfaatkan arsip citra satelit Landsat yang tersedia sejak tahun 1984 hingga 2025. Untuk meningkatkan akurasi posisi garis pantai, data citra dikoreksi menggunakan model pasang surut Ina-Tides sehingga perbedaan ketinggian muka air laut pada saat perekaman citra dapat diperhitungkan. Sementara itu, identifikasi batas darat dan perairan dilakukan menggunakan algoritma Combined Water Index yang mengombinasikan Modified Normalized Difference Water Index (MNDWI) dan kanal Near Infrared (NIR), sehingga mampu membedakan area perairan dan daratan dengan lebih baik.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260708-proses.webp" alt="Proses" style="width:100%;height:auto"><figcaption>Proses pengolahan garis pantai</figcaption></figure>
+<p>Penggunaan data historis selama lebih dari empat dekade memberikan banyak manfaat bagi pengelolaan wilayah pesisir. Selain memudahkan pemantauan perubahan garis pantai yang berdampak langsung pada masyarakat, analisis ini juga memungkinkan pengukuran laju perubahannya dari waktu ke waktu. Hasil kajian bahkan menunjukkan adanya perubahan garis pantai yang berkaitan dengan peristiwa gempa megathrust Aceh–Nias tahun 2004–2005, yang mengubah kondisi pesisir di beberapa wilayah terdampak.</p>
+<p>Meski demikian, pemetaan garis pantai di Indonesia memiliki tantangan tersendiri. Karakteristik perairan yang sangat beragam menyebabkan tidak ada satu algoritma yang selalu cocok untuk seluruh wilayah pesisir. Kesalahan delineasi garis pantai juga dapat terjadi pada area tambak, kolam, atau danau yang memiliki karakteristik spektral mirip dengan perairan laut. Oleh karena itu, pemilihan algoritma yang sesuai dengan kondisi lokal menjadi faktor penting untuk menghasilkan informasi garis pantai yang akurat dan dapat diandalkan sebagai dasar pengambilan keputusan.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="garis pantai" term="garis pantai"/>
+        <category label="citra" term="citra"/>
+        <category label="indeks" term="indeks"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Menyiapkan Talenta Geospasial Masa Depan Melalui Program Magang BIG]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/program-magang-big-2026/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/program-magang-big-2026/"/>
+        <updated>2026-07-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Melalui pengalaman belajar langsung di lingkungan kerja, peserta magang memperoleh kesempatan mengembangkan kompetensi, memperluas wawasan, dan berkontribusi dalam mendukung pengelolaan informasi geospasial.]]></summary>
+        <content type="html"><![CDATA[<p>Sebagai bagian dari upaya memperkuat ekosistem geospasial nasional, BIG terus menjalin kemitraan dengan berbagai perguruan tinggi dalam pengembangan teknologi geospasial. Salah satu bentuk kolaborasi tersebut diwujudkan melalui program magang yang diikuti oleh tiga mahasiswa Jurusan Teknik Geodesi, Universitas Diponegoro (UNDIP). Program yang berlangsung selama dua bulan sejak 29 Juni 2026 ini memberikan kesempatan kepada mahasiswa untuk terlibat langsung dalam pemanfaatan data satelit dan teknologi geospasial terkini.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260708-kegiatan-magang.webp" alt="Mahasiswa sedang praktik pengolahan citra" style="width:100%;height:auto"><figcaption>Mahasiswa sedang praktik pengolahan citra</figcaption></figure>
+<p>Dalam program magang ini, para mahasiswa mengangkat tema penelitian yang relevan dengan kebutuhan pengelolaan sumber daya alam dan lingkungan, yaitu identifikasi sebaran terumbu karang, deteksi tumpahan minyak, dan analisis spatio-temporal mangrove. Untuk mendukung kegiatan tersebut, digunakan data satelit Sentinel-1 dalam deteksi tumpahan minyak, sementara Sentinel-2 dimanfaatkan untuk analisis terumbu karang dan mangrove. Melalui kegiatan ini, mahasiswa tidak hanya mempelajari teori, tetapi juga menerapkannya langsung pada studi kasus yang nyata.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260708-hasil-magang2.webp" alt="Pengambilan sampel dengan platform Piksel" style="width:100%;height:auto"><figcaption>Pengambilan sampel dengan platform Piksel</figcaption></figure>
+<p>Selama menjalani magang, para peserta memperoleh pengalaman dalam pengolahan data geospasial berbasis komputasi awan melalui platform Piksel. Laili Nisa menuturkan bahwa Piksel mudah digunakan dan memberikan pengalaman yang mirip dengan Google Colab. Sementara itu, Arva Akhadi menjelaskan bahwa sebelum melakukan pengolahan data, mereka terlebih dahulu mempelajari pemrograman Python sebagai bekal utama dalam analisis data. Menurutnya, penggunaan AI sangat membantu dalam proses penulisan kode, meskipun hasil yang diberikan tetap perlu diverifikasi untuk memastikan keakuratannya.</p>
+<p>Selain memperoleh pengalaman teknis, para mahasiswa juga menghadapi berbagai tantangan selama proses pembelajaran. Nur Afrizal menyampaikan bahwa salah satu kendala yang ditemui adalah kernel yang terkadang mengalami restart saat proses pengolahan data berlangsung. Kendala tersebut telah disampaikan kepada tim teknis BIG dan sudah ditindaklanjuti untuk perbaikan layanan. Melalui program ini, para peserta berharap dapat meningkatkan kemampuan mereka dalam analisis geospasial sekaligus memperoleh pengalaman praktis yang akan menjadi bekal berharga dalam dunia profesional di masa depan.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="magang" term="magang"/>
+        <category label="training" term="training"/>
+        <category label="geospasial" term="geospasial"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Technical Earth Observation Workshop di University of Sydney Menggunakan Platform Piksel]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/workshop-observasi-bumi-2026/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/workshop-observasi-bumi-2026/"/>
+        <updated>2026-07-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[BIG bersama Geoscience Australia menyelenggarakan Technical Earth Observation Workshop di University of Sydney untuk melatih staf mengolah citra satelit menggunakan platform Piksel.]]></summary>
+        <content type="html"><![CDATA[<p>Dalam rangka meningkatkan kapasitas staf BIG dalam pengolahan data citra satelit berbasis platform Piksel, telah dilaksanakan Technical Earth Observation Workshop bertempat di The University of Sydney (USYD), Sydney, Australia pada tanggal 9–13 Februari 2026. Kegiatan ini didukung oleh Geoscience Australia (GA) dengan menghadirkan pakar pengembang Digital Earth Australia.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260707-foto-bareng.webp" alt="Foto Bersama" style="width:100%;height:auto"><figcaption>Foto bersama BIG dan GA</figcaption></figure>
+<p>Workshop tersebut diikuti oleh 7 orang staf dari Direktorat Pemetaan Tematik (DPT) dan Direktorat Pemetaan Rupabumi Wilayah Laut dan Pantai (DPRWLP), BIG. Adapun program ini merupakan tindak lanjut dari Memorandum Saling Pengertian antara BIG dan GA dalam kerangka Marine Resources Initiative (MRI). Pada kesempatan ini USYD bertindak sebagai fasilitator pelatihan dan tuan rumah kegiatan.</p>
+<p>Direktur Pemetaan Tematik BIG, Gatot Pramono, menyampaikan apresiasinya kepada pihak GA dan USYD atas keramahan dan kolaborasi yang luar biasa, serta pengetahuan dan pengalaman yang telah dibagikan selama kegiatan berlangsung. Sementara itu, Matthew Ellis dari GA menekankan bahwa kerja sama antara BIG dan GA bukan hanya memperkuat hubungan bilateral, tetapi juga berkontribusi nyata dalam menghadapi tantangan global, seperti krisis iklim dan degradasi lingkungan.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260707-coastline.webp" alt="Garis Pantai" style="width:100%;height:auto"><figcaption>Analisis Garis Pantai</figcaption></figure>
+<p>Workshop ini dilaksanakan dengan metode pembelajaran teknis berbasis praktik langsung (hands-on training) menggunakan platform Piksel. Kegiatan menghasilkan dua produk utama, yaitu citra GeoMAD Indonesia bebas awan dari Sentinel-2 serta data garis pantai multitahun berbasis Landsat. Hasil ini menjadi fondasi penting bagi pengembangan produk turunan lain, seperti peta penutup lahan dan analisis kebencanaan. Ke depan, kolaborasi akan terus diperkuat untuk menghasilkan inovasi pemetaan tematik yang mendukung pengelolaan wilayah dan sumber daya alam di Indonesia.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="workshop" term="workshop"/>
+        <category label="training" term="training"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Piksel Membantu Monitoring Longsoran di Aceh Tengah]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/monitor-longsor-aceh/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/monitor-longsor-aceh/"/>
+        <updated>2026-06-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Tanah longsor yang terjadi di Aceh Tengah telah berdampak pada kehidupan masyarakat. Piksel berhasil memonitor perkembangan bencana tersebut. [Foto: Antara/Abiyyu]]]></summary>
+        <content type="html"><![CDATA[<p>Longsoran yang terjadi di Kampung Pondok Balik, Kecamatan Ketol, Kabupaten Aceh Tengah, merupakan fenomena gerakan tanah yang terus berkembang dan menjadi perhatian karena dampaknya terhadap lingkungan serta infrastruktur di sekitarnya. Perubahan bentang lahan yang berlangsung secara progresif telah membentuk area longsoran yang semakin luas dari waktu ke waktu. Untuk memantau perkembangan tersebut, dilakukan analisis menggunakan citra satelit Sentinel-2 yang diakses melalui platform Piksel yang dikembangkan oleh  Direktorat Pemetaan Tematik, Badan Informasi Geospasial.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260629-2-citra.webp" alt="Citra Sentinel 2" style="width:100%;height:auto"><figcaption><strong>Citra Sentinel-2 menunjukkan perubahan longsoran </strong></figcaption></figure>
+<p>Hasil interpretasi citra Sentinel-2 menunjukkan bahwa luas longsoran di Kampung Pondok Balik relatif stabil pada November–Desember 2025, yaitu sekitar 27.724 m². Memasuki Januari 2026, luas longsoran meningkat menjadi 29.170 m² yang menandakan proses pergerakan tanah masih berlangsung. Perkembangan paling signifikan terjadi antara Januari dan Februari 2026, ketika luas longsoran bertambah sekitar 7.026 m², dari 29.170 m² menjadi 36.196 m². Peningkatan yang cukup tajam ini mengindikasikan adanya fase percepatan aktivitas longsoran yang diduga dipengaruhi oleh tingginya curah hujan dan meningkatnya kejenuhan air dalam tanah.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260629-3-grafik.webp" alt="Perubahan area longsor" style="width:70%;height:auto"><figcaption><strong>Perubahan luas area longsoran (m²)</strong></figcaption></figure>
+<p>Pada periode berikutnya, luas longsoran terus bertambah meskipun dengan laju yang lebih rendah, yaitu mencapai 38.180 m² pada Maret 2026 dan 38.901 m² pada April 2026. Setelah itu, tidak teridentifikasi perubahan luas yang signifikan hingga Juni 2026. Secara keseluruhan, area longsoran mengalami peningkatan sekitar 11.177 m² atau 40,3% dibandingkan kondisi awal pemantauan. Stabilnya luas longsoran sejak April hingga Juni 2026 menunjukkan bahwa aktivitas perluasan area longsoran mulai melambat, meskipun kondisi lereng masih perlu dipantau untuk mengantisipasi kemungkinan reaktivasi pada musim hujan berikutnya.</p>
+<p>Peta hasil pemantauan memperlihatkan bahwa perubahan area longsoran tidak hanya terjadi pada bagian inti longsoran, tetapi juga berkembang ke arah luar membentuk perluasan yang cukup jelas pada sisi selatan dan tenggara. Tumpang susun batas longsoran dari setiap periode pengamatan menunjukkan pola pertumbuhan yang konsisten, dengan area terdampat semakin meluas dari bulan ke bulan. Informasi ini memberikan gambaran yang lebih jelas mengenai arah perkembangan longsoran dan wilayah yang berpotensi terdampak pada masa mendatang.</p>
+<figure style="text-align:center"><img src="https://staging.piksel.big.go.id/img/preview/20260629-1-peta.webp" alt="Peta longsor" style="width:80%;height:auto"><figcaption><strong>Peta perkembangan area longsoran periode Desember 2025 – Juni 2026</strong></figcaption></figure>
+<p>Perkembangan spasial yang terekam pada peta menunjukkan bahwa perluasan longsoran cenderung bergerak mengikuti zona lereng yang lebih rendah. Area yang mengalami penambahan luas terbesar berada pada bagian kaki longsoran, yang mengindikasikan adanya perpindahan material ke arah bawah lereng. Pola tersebut menunjukkan bahwa proses gerakan tanah masih aktif meskipun laju perkembangannya mulai menurun pada periode akhir pemantauan.</p>
+<p>Salah satu temuan penting dari hasil pemetaan adalah hubungan antara perkembangan longsoran dan terputusnya Jalan Simpang Balik-Blang Mancung. Peta menunjukkan bahwa area longsoran terus bergerak mendekati koridor jalan sehingga jarak antara tepi longsoran dan badan jalan semakin berkurang. Kondisi ini meningkatkan tingkat kerentanan infrastruktur transportasi terhadap kerusakan, baik berupa retakan, penurunan badan jalan, maupun gangguan akses apabila terjadi perkembangan longsoran lanjutan.</p>
+<p>Hasil pemantauan berbasis citra satelit Sentinel-2 menunjukkan bahwa metode penginderaan jauh mampu memberikan informasi yang efektif untuk memantau dinamika longsoran secara berkala. Data yang diperoleh tidak hanya menggambarkan perubahan luas area terdampak, tetapi juga menunjukkan arah perkembangan longsoran dan potensi ancamannya terhadap infrastruktur. Informasi tersebut dapat menjadi dasar penting dalam mendukung kegiatan mitigasi bencana, perencanaan penanganan, serta pengambilan keputusan bagi pemerintah dan pemangku kepentingan dalam upaya mengurangi risiko bencana di kawasan Pondok Balik, Kecamatan Ketol, Kabupaten Aceh Tengah.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="platform" term="platform"/>
+        <category label="bencana" term="bencana"/>
+        <category label="longsor" term="longsor"/>
+        <category label="monitoring" term="monitoring"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pemantauan Tutupan Hutan dengan Teknologi Penginderaan Jauh]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/pemantauan-hutan/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/pemantauan-hutan/"/>
+        <updated>2026-04-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Memanfaatkan data radar Sentinel-1 dan optik Sentinel-2 untuk memantau perubahan tutupan hutan secara berkala dan mendeteksi aktivitas deforestasi.]]></summary>
+        <content type="html"><![CDATA[<p>Kombinasi data radar Sentinel-1 dan data optik Sentinel-2 memberikan kemampuan pemantauan hutan yang komprehensif, termasuk di wilayah yang sering tertutup awan. Teknologi ini memungkinkan deteksi perubahan tutupan hutan secara berkala.</p>
+<p>Piksel menyediakan pipeline data yang telah diproses menjadi Analysis Ready Data (ARD), sehingga pengguna dapat langsung melakukan analisis tanpa perlu preprocessing yang rumit.</p>]]></content>
+        <author>
+            <name>Ali Amarullah</name>
+        </author>
+        <category label="kehutanan" term="kehutanan"/>
+        <category label="deforestasi" term="deforestasi"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Peran Citra Satelit dalam Tanggap Darurat Bencana]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/tanggap-bencana/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/tanggap-bencana/"/>
+        <updated>2026-04-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bagaimana data satelit real-time mendukung upaya tanggap darurat dan penilaian dampak pasca-bencana di berbagai wilayah Indonesia.]]></summary>
+        <content type="html"><![CDATA[<p>Indonesia sebagai negara kepulauan dengan aktivitas geologis tinggi memerlukan sistem tanggap bencana yang cepat dan akurat. Citra satelit memainkan peran krusial dalam menyediakan informasi kondisi permukaan bumi secara real-time.</p>
+<p>Melalui Piksel, data pasca-bencana dapat diakses dengan cepat untuk penilaian kerusakan, identifikasi area terdampak, dan perencanaan respons.</p>]]></content>
+        <author>
+            <name>Muhammad Taufik</name>
+        </author>
+        <category label="bencana" term="bencana"/>
+        <category label="tanggap-darurat" term="tanggap-darurat"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pemetaan Perubahan Garis Pantai dengan Data Satelit]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/pemetaan-pesisir/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/pemetaan-pesisir/"/>
+        <updated>2026-03-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Analisis perubahan garis pantai di pesisir utara Jawa menggunakan data time-series satelit untuk memahami dampak perubahan iklim dan abrasi.]]></summary>
+        <content type="html"><![CDATA[<p>Pesisir utara Jawa mengalami perubahan signifikan dalam beberapa dekade terakhir. Menggunakan data time-series dari satelit Landsat dan Sentinel, kita dapat memantau dan mengukur laju perubahan garis pantai secara akurat.</p>
+<p>Platform Piksel menyediakan akses ke arsip data historis yang memungkinkan analisis jangka panjang terhadap dinamika pesisir Indonesia.</p>]]></content>
+        <author>
+            <name>Gatot Haryo Pramono</name>
+        </author>
+        <category label="pesisir" term="pesisir"/>
+        <category label="perubahan-iklim" term="perubahan-iklim"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Workshop Komputasi Awan untuk Pengolahan Data Geospasial]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/workshop-komputasi-awan/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/workshop-komputasi-awan/"/>
+        <updated>2026-03-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Workshop ini membahas pemanfaatan layanan komputasi awan Piksel untuk pengolahan data geospasial berskala besar tanpa memerlukan infrastruktur lokal.]]></summary>
+        <content type="html"><![CDATA[<p>Komputasi awan mengubah cara kita mengolah data geospasial. Tidak perlu lagi investasi besar dalam infrastruktur hardware — cukup gunakan Sandbox Piksel yang menyediakan lingkungan Jupyter terintegrasi dengan akses langsung ke data citra satelit.</p>
+<p>Workshop ini dirancang untuk peneliti, akademisi, dan praktisi yang ingin memanfaatkan teknologi cloud computing untuk analisis geospasial.</p>]]></content>
+        <author>
+            <name>Ali Amarullah</name>
+        </author>
+        <category label="workshop" term="workshop"/>
+        <category label="komputasi-awan" term="komputasi-awan"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pemantauan Lahan Pertanian Menggunakan Citra Satelit Sentinel-2]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/pemantauan-lahan-pertanian/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/pemantauan-lahan-pertanian/"/>
+        <updated>2026-02-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Pemanfaatan data Sentinel-2 untuk memantau kondisi lahan pertanian secara real-time di berbagai wilayah Indonesia, meningkatkan ketahanan pangan nasional.]]></summary>
+        <content type="html"><![CDATA[<p>Data Sentinel-2 memberikan kemampuan pemantauan lahan pertanian dengan resolusi spasial 10 meter dan revisi berkala setiap 5 hari. Hal ini memungkinkan deteksi dini perubahan kondisi tanaman dan identifikasi area yang memerlukan perhatian khusus.</p>
+<p>Melalui Platform Piksel, data ini dapat diakses dan diolah langsung menggunakan Jupyter Sandbox tanpa perlu mengunduh data secara manual.</p>]]></content>
+        <author>
+            <name>Muhammad Taufik</name>
+        </author>
+        <category label="pertanian" term="pertanian"/>
+        <category label="sentinel" term="sentinel"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Peluncuran Platform Piksel untuk Observasi Bumi Digital Indonesia]]></title>
+        <id>https://staging.piksel.big.go.id/main-website/blog/peluncuran-platform-piksel/</id>
+        <link href="https://staging.piksel.big.go.id/main-website/blog/peluncuran-platform-piksel/"/>
+        <updated>2026-01-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Platform Piksel resmi diluncurkan untuk mendukung observasi bumi digital di wilayah Indonesia melalui integrasi citra satelit dan teknologi komputasi awan.]]></summary>
+        <content type="html"><![CDATA[<p>Platform Piksel hadir sebagai solusi komprehensif untuk memudahkan akses dan analisis data citra satelit di Indonesia. Dengan mengadopsi teknologi Open Data Cube, platform ini memungkinkan pengolahan data geospasial secara efisien dan terukur.</p>
+<p>Melalui kolaborasi strategis dengan Geoscience Australia, Piksel menghadirkan infrastruktur data geospasial nasional yang mendukung pengambilan keputusan berbasis data di berbagai sektor.</p>]]></content>
+        <author>
+            <name>Tim Piksel</name>
+            <uri>https://pik-sel.id</uri>
+        </author>
+        <category label="platform" term="platform"/>
+        <category label="peluncuran" term="peluncuran"/>
+    </entry>
+</feed>
