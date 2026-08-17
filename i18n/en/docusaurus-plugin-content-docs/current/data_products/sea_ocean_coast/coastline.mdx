@@ -60,7 +60,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
     {
       label: 'View on Map',
       subtitle: 'Interactive data exploration',
-      href: 'https://maps.staging.piksel.big.go.id',
+      href: 'https://maps.staging.piksel.big.go.id/#share=s-cjrtcwV1xSg3EVqkrjYYAmVo3CZ',
       icon: 'map',
       external: true,
     },
@@ -90,7 +90,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Indonesia has a highly dynamic coastal zone, with more than 60% of the population living within a 50 km radius of the coastline. This coastline continuously faces diverse challenges such as extreme weather, climate change, sea-level rise, and rapid coastal development. A thorough understanding of how the coastline responds to these pressures is crucial for supporting sustainable coastal management from social, environmental, and economic perspectives.
 
-Ina Coastline is a geospatial product built on the Piksel platform that maps Indonesia's shoreline position at near-mean sea level on an annual basis since 1987. By integrating historical Landsat satellite imagery and tidal modelling, the product generates annual shoreline data and detailed rate-of-change information. This enables quantitative observation of abrasion and accretion dynamics across various coastal landforms — beaches, sandbars, river mouths, and tidal flats — over time.
+Ina Coastline is a geospatial product built on the Piksel platform that maps Indonesia's shoreline position at near-mean sea level on an annual basis since 1987. By integrating historical Landsat satellite imagery and tidal modelling, the product generates annual shoreline data and detailed rate-of-change information. This enables quantitative observation of erosion and accretion dynamics across various coastal landforms — beaches, sandbars, river mouths, and tidal flats — over time.
 
 Through this dataset, annual shoreline change trends can be analysed at both local and national scales, facilitating historical mapping of coastal change patterns and supporting periodic data updates.
 
@@ -121,7 +121,7 @@ Ina Coastline is derived from the Landsat Surface Reflectance dataset collected 
 
 ## Applications
 
-- Monitoring and mapping abrasion and accretion rates along Indonesia's coastline quantitatively.
+- Monitoring and mapping coastal erosion and accretion rates along Indonesia's coastline quantitatively.
 - Assessing the impact of local and regional coastal management policies based on historical trend analysis.
 - Modelling shoreline response and sensitivity to coastal dynamic drivers, such as extreme weather, sea-level rise, and rapid coastal development.
 - Providing a historical database for geomorphological studies to understand the patterns, processes, and causes of shoreline change over time.
@@ -293,7 +293,7 @@ Extensive validation against independent coastal monitoring datasets was conduct
 
 ### Rate of Change Points
 
-- Rate of change point data presents the magnitude of spatial trends, but does not automatically identify the primary cause of change. In areas with rapid coastal development, construction of channels or waterways may be detected as abrasion hotspots. Conversely, reclamation, port construction, or jetty structures may be detected as accretion hotspots. Rate of change interpretations must therefore be evaluated alongside annual shoreline data and comparative satellite imagery.
+- Rate of change point data presents the magnitude of spatial trends, but does not automatically identify the primary cause of change. In areas with rapid coastal development, construction of channels or waterways may be detected as erosion hotspots. Conversely, reclamation, port construction, or jetty structures may be detected as accretion hotspots. Rate of change interpretations must therefore be evaluated alongside annual shoreline data and comparative satellite imagery.
 - Rate of change point accuracy may decrease in coastal environments with rapid non-linear change, such as complex river mouth deposits. In these areas, users are advised to perform direct visual verification on the annual shoreline data layer used.
 
 ### Data Quality Issues
@@ -384,7 +384,7 @@ All Ina Coastline data passes through an automatic screening process to detect p
       <td>**rate_time**</td>
       <td>Float</td>
       <td>Metres per year</td>
-      <td>Annual rate of change (m/yr) calculated using linear regression of annual shoreline distance against time (excluding _outliers_). Negative values indicate abrasion; positive values indicate accretion.</td>
+      <td>Annual rate of change (m/yr) calculated using linear regression of annual shoreline distance against time (excluding _outliers_). Negative values indicate erosion; positive values indicate accretion.</td>
     </tr>
     <tr>
       <td>**sig_time**</td>
@@ -438,7 +438,7 @@ All Ina Coastline data passes through an automatic screening process to detect p
       <td>**nsm**</td>
       <td>Float</td>
       <td>Metres</td>
-      <td>_Net Shoreline Movement_ (NSM): Net distance (in metres) between the oldest shoreline (1987) and the most recent (excluding _outliers_). Negative values indicate abrasion; positive values indicate accretion.</td>
+      <td>_Net Shoreline Movement_ (NSM): Net distance (in metres) between the oldest shoreline (1987) and the most recent (excluding _outliers_). Negative values indicate erosion; positive values indicate accretion.</td>
     </tr>
     <tr>
       <td>**max_year**</td>
